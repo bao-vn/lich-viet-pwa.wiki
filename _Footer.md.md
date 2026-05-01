@@ -1,0 +1,1 @@
+*Lịch Việt PWA · [MIT License](https://github.com/bao-vn/lich-viet-pwa/blob/main/LICENSE) · Thuật toán [Hồ Ngọc Đức](https://honguyenviet.com/amlich/calrules.html) / Jean Meeus 1998 · Made with ❤️ by [Bao Vo](https://github.com/bao-vn)*
